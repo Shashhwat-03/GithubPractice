@@ -1,1 +1,1 @@
-Database is created.
+Database is created for the project.
